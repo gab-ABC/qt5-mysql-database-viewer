@@ -2,7 +2,7 @@
 
 Application de bureau en C++/Qt5 permettant de se connecter à une base de données MySQL distante, de lister ses tables et d'afficher leur contenu dans une interface graphique.
 
-Projet réalisé dans le cadre d'un TP BTS SNIR portant sur l'accès aux bases de données avec Qt5 (`QSqlDatabase`, `QSqlQuery`, `QSqlRecord`).
+Projet réalisé dans le cadre d'un TP BTS CIEL portant sur l'accès aux bases de données avec Qt5 (`QSqlDatabase`, `QSqlQuery`, `QSqlRecord`).
 
 ## Fonctionnalités
 
@@ -62,4 +62,4 @@ Projet réalisé dans le cadre d'un TP BTS SNIR portant sur l'accès aux bases d
 
 ## Auteur
 
-Colliau G. — projet réalisé dans le cadre du BTS SNIR.
+Colliau G. — projet réalisé dans le cadre du BTS CIEL.
